@@ -1,0 +1,3 @@
+modelo,n,material_correct,material_accuracy,defect_correct,defect_accuracy,simultaneous_correct,simultaneous_accuracy
+E13_maximum,1952,1639,0.8396516393442623,1503,0.7699795081967213,1252,0.6413934426229508
+E13_light,1952,1623,0.8314549180327869,1475,0.7556352459016393,1220,0.625
