@@ -1,0 +1,7 @@
+scope,task,only_maximum_correct,only_light_correct,mcnemar_p_unadjusted
+validation_fit,material,23,21,0.880395821280672
+validation_fit,defect,129,90,0.010072669086908084
+validation_fit,joint,127,98,0.06170761574218007
+internal_oof,material,27,19,0.3019956131896606
+internal_oof,defect,112,61,0.0001298019247418512
+internal_oof,joint,116,69,0.0006781790955458553
