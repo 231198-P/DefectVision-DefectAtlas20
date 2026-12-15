@@ -1,0 +1,6 @@
+{
+  "evaluation_config_sha256": "7e622ab123559f6b662d27184704c780b1a1e953220824c9ac3501ae666532c7",
+  "evaluation_n": 1952,
+  "split_sha256": "35e1682fc8b9d6a5d9ca142ec4b6e2ab988ab7b4cfa1f4e1bb48842c981d9ecc",
+  "source": "Notebook 16, frozen E13 and predictions; notebook 17, JPEG previews and individual Grad-CAM overlays."
+}
