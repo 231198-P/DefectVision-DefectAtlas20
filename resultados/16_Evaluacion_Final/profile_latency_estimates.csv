@@ -1,0 +1,5 @@
+profile,device,models,complete,estimated_sum_mean_ms,model_bytes
+E13_maximum,/GPU:0,8,True,456.48115774997683,531234836
+E13_light,/GPU:0,4,True,92.75520783331122,307749263
+E13_maximum,/CPU:0,8,True,6331.700590166653,531234836
+E13_light,/CPU:0,4,True,1448.1110065833368,307749263
