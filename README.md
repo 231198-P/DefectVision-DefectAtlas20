@@ -73,6 +73,17 @@ La aplicación se distribuye sin los pesos neuronales. La demostración consulta
 
 El notebook 18 busca los modelos por tamaño y SHA-256 exactos, y no genera los paquetes cuyos modelos requeridos falten. No necesita GPU, dataset ni reentrenamiento. No sustituir los pesos por checkpoints diferentes. La inferencia sobre fotografías nuevas aún requiere validación en el equipo de destino. Los archivos de salida de Kaggle no han sido comprobados directamente desde esta integración.
 
+## Código de DefectVision v1.1
+
+**Publicación parcial: la carpeta aún no es una distribución ejecutable completa.** Los siguientes seis archivos se incorporaron desde el ZIP original y se verificaron contra sus identificadores de contenido Git:
+
+- [Servidor local](DefectVision/app.py) y [motor de inferencia](DefectVision/engine.py).
+- [Interfaz HTML](DefectVision/web/index.html).
+- [Inicio en Windows](DefectVision/Iniciar_Windows.bat) e [instalación de inferencia](DefectVision/Instalar_Inferencia.bat).
+- [Notebook 18 de exportación de modelos](DefectVision/18_Exportar_Modelos_DefectVision.ipynb), también disponible en Kaggle.
+
+Todavía faltan archivos originales de configuración y datos de demostración, recursos CSS y JavaScript, imágenes, pruebas y otros componentes. Para ejecutar la aplicación utilizar el ZIP completo de la versión 1.1, no esta carpeta parcial. Los pesos neuronales se recuperan por separado mediante el notebook 18.
+
 ## Estado de publicación
 
 Repositorio en preparación. El archivo base de la investigación contiene código de la aplicación, notebooks E12, E13, 16, 17 y 18 y resultados seleccionados. Los 17 enlaces directos a Kaggle están incorporados; queda pendiente la comprobación independiente de acceso y la transferencia de los archivos locales. El dataset completo, los pesos pesados y el manuscrito se mantendrán fuera de este repositorio. Los recursos visuales de terceros requieren verificar los permisos de redistribución.
