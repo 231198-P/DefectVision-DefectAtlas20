@@ -54,6 +54,16 @@ Fuente: evaluación final archivada de la investigación (1 952 imágenes). No c
 
 Mantener las particiones y semilla originales; recuperar los notebooks de análisis y entrenamiento E01–E11, ejecutar E12 y E13 y, finalmente, la evaluación 16 y Grad-CAM 17. No utilizar el conjunto de prueba para ajustar hiperparámetros ni umbrales. DefectVision requiere los pesos originales en formato `.keras` para nuevas inferencias.
 
+## Descargar DefectVision v1.1
+
+**[Descargar aplicación completa (ZIP, 2,90 MiB)](https://github.com/231198-P/DefectVision-DefectAtlas20/raw/refs/heads/main/DefectVision_v1.1.zip)**
+
+El ZIP contiene los 212 archivos originales de la aplicación, incluida la interfaz, configuración del ensemble, pruebas y galería de 32 casos con resultados y Grad-CAM archivados. Se verificó su integridad y su coincidencia exacta con el archivo original.
+
+SHA-256: `a362dec08f15b778b5cd8528cc7a278a6cef24429b6e13def470fde213245ebf`.
+
+**Inicio rápido en Windows:** extraer el ZIP, instalar Python 3.11–3.13 de 64 bits si es necesario, abrir la carpeta extraída `DefectVision/` y ejecutar `Iniciar_Windows.bat` para la demostración. Para clasificar fotografías nuevas, recuperar los pesos mediante el notebook 18 y ejecutar `Instalar_Inferencia.bat`, como se explica abajo. Consultar el README incluido en el ZIP y la [atribución de imágenes](DefectVision/ATRIBUCION_DATOS.md).
+
 ## DefectVision v1.1: recuperación de los modelos neuronales
 
 La aplicación se distribuye sin los pesos neuronales. La demostración consulta predicciones archivadas de 32 casos de la evaluación independiente; no realiza una nueva inferencia. Para analizar fotografías nuevas se necesitan TensorFlow y los pesos originales.
@@ -75,15 +85,15 @@ El notebook 18 busca los modelos por tamaño y SHA-256 exactos, y no genera los 
 
 ## Código de DefectVision v1.1
 
-**Publicación parcial: la carpeta aún no es una distribución ejecutable completa.** Los siguientes seis archivos se incorporaron desde el ZIP original y se verificaron contra sus identificadores de contenido Git:
+**La distribución completa está disponible en el ZIP anterior.** La carpeta de código descomprimido en GitHub es parcial; no se debe utilizar por sí sola para ejecutar la aplicación. Los siguientes seis archivos se incorporaron desde el ZIP original y se verificaron contra sus identificadores de contenido Git:
 
 - [Servidor local](DefectVision/app.py) y [motor de inferencia](DefectVision/engine.py).
 - [Interfaz HTML](DefectVision/web/index.html).
 - [Inicio en Windows](DefectVision/Iniciar_Windows.bat) e [instalación de inferencia](DefectVision/Instalar_Inferencia.bat).
 - [Notebook 18 de exportación de modelos](DefectVision/18_Exportar_Modelos_DefectVision.ipynb), también disponible en Kaggle.
 
-Todavía faltan archivos originales de configuración y datos de demostración, recursos CSS y JavaScript, imágenes, pruebas y otros componentes. Para ejecutar la aplicación utilizar el ZIP completo de la versión 1.1, no esta carpeta parcial. Los pesos neuronales se recuperan por separado mediante el notebook 18.
+Los archivos de configuración, datos de demostración, CSS y JavaScript, imágenes, pruebas y demás componentes se encuentran en el ZIP completo. Los pesos neuronales se recuperan por separado mediante el notebook 18.
 
 ## Estado de publicación
 
-Repositorio en preparación. El archivo base de la investigación contiene código de la aplicación, notebooks E12, E13, 16, 17 y 18 y resultados seleccionados. Los 17 enlaces directos a Kaggle están incorporados; queda pendiente la comprobación independiente de acceso y la transferencia de los archivos locales. El dataset completo, los pesos pesados y el manuscrito se mantendrán fuera de este repositorio. Los recursos visuales de terceros requieren verificar los permisos de redistribución.
+La aplicación v1.1 completa está publicada como ZIP y los 17 enlaces directos a Kaggle están incorporados. La consulta del código descomprimido y de los resultados seleccionados en GitHub es complementaria. Quedan pendientes la verificación independiente de acceso a todos los outputs de Kaggle, la inferencia real con los pesos originales y la transferencia de otros archivos locales de investigación. El dataset completo, los pesos pesados y el manuscrito se mantienen fuera del repositorio. Los recursos visuales se atribuyen a los autores del dataset según la documentación de licencia disponible.
