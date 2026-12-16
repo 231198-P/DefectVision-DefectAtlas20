@@ -15,7 +15,31 @@ Se compararon CNN propia, MobileNetV2 y EfficientNetB0 a 224 y 512 px. Los exper
 - [Copia del dataset utilizada](https://www.kaggle.com/datasets/pjgamer/defectatlas-20).
 - [DefectAtlas-20 — dataset original](https://doi.org/10.5281/zenodo.21719370).
 
-Enlaces procedentes de la documentación original. Los experimentos E01–E13 están publicados en Kaggle según confirmación del autor; la verificación individual de sus enlaces queda pendiente.
+## Experimentos y notebooks originales
+
+| ID | Metodología / etapa | Notebook original en Kaggle |
+| --- | --- | --- |
+| 01 | Análisis y particiones del dataset | [Abrir notebook](https://www.kaggle.com/code/pjgamer/01-analisis-dataset-defectatlas20) |
+| E01 | CNN propia, 224 px | [Abrir notebook](https://www.kaggle.com/code/pjgamer/02-cnn-propia-defectatlas20-v3) |
+| E02 | CNN propia, 512 px | [Abrir notebook](https://www.kaggle.com/code/pjgamer/03-cnn-propia-512-defectatlas20) |
+| E03 | MobileNetV2, 224 px | [Abrir notebook](https://www.kaggle.com/code/pjgamer/04-mobilenetv2-224-defectatlas20) |
+| E04 | MobileNetV2, 512 px | [Abrir notebook](https://www.kaggle.com/code/pjgamer/05-mobilenetv2-512-defectatlas20) |
+| E05 | EfficientNetB0, 224 px | [Abrir notebook](https://www.kaggle.com/code/pjgamer/06-efficientnetb0-224-defectatlas20) |
+| E06 | EfficientNetB0, 512 px | [Abrir notebook](https://www.kaggle.com/code/pjgamer/07-efficientnetb0-512-defectatlas20) |
+| E07 | EfficientNetB0 especializado en materiales | [Abrir notebook](https://www.kaggle.com/code/pjgamer/09-efficientnetb0-materiales-e07) |
+| E08 | EfficientNetB0 multitarea | [Abrir notebook](https://www.kaggle.com/code/pjgamer/10-efficientnetb0-multitarea-e08) |
+| E09 | Ensemble | [Abrir notebook](https://www.kaggle.com/code/pjgamer/11-ensemble-defectatlas20-e09) |
+| E10 | EfficientNetB3 especializado en materiales | [Abrir notebook](https://www.kaggle.com/code/pjgamer/12-efficientnetb3-materiales-e10) |
+| E11 | EfficientNetB3 con fine-tuning | [Abrir notebook](https://www.kaggle.com/code/pjgamer/13-efficientnetb3-finetuning-e11) |
+| E12 | Test-Time Augmentation (TTA) | [Abrir notebook](https://www.kaggle.com/code/pjgamer/14-tta-defectatlas20-e12) |
+| E13 | Ensemble avanzado | [Abrir notebook](https://www.kaggle.com/code/pjgamer/15-ensemble-avanzado-defectatlas20-e13) |
+| 16 | Evaluación científica final | [Abrir notebook](https://www.kaggle.com/code/pjgamer/16-evaluacion-final-defectatlas20) |
+| 17 | Grad-CAM e interpretabilidad | [Abrir notebook](https://www.kaggle.com/code/pjgamer/17-gradcam-interpretabilidad-defectatlas20) |
+| 18 | Exportación de modelos para DefectVision | [Abrir notebook](https://www.kaggle.com/code/pjgamer/18-exportar-modelos-defectvision) |
+
+Los 17 enlaces fueron proporcionados directamente por el autor, quien confirma que los notebooks son públicos. La numeración conserva los identificadores originales de Kaggle, incluido el salto de 07 a 09; E01–E13 están representados sin omisiones. Para consultar las ejecuciones y los archivos disponibles, abrir el notebook y revisar las versiones guardadas y la sección Output. La accesibilidad de cada destino y sus archivos de salida aún no se ha comprobado de forma independiente.
+
+[Inventario de notebooks y disponibilidad local](notebooks/README.md).
 
 ## Resultados de prueba independiente
 
@@ -32,4 +56,4 @@ Mantener las particiones y semilla originales; recuperar los notebooks de análi
 
 ## Estado de publicación
 
-Repositorio en preparación. El archivo base de la investigación contiene código de la aplicación, notebooks E12, E13, 16, 17 y 18 y resultados seleccionados. Su incorporación y la verificación de enlaces individuales están pendientes. El dataset completo, los pesos pesados y el manuscrito se mantendrán fuera de este repositorio. Los recursos visuales de terceros requieren verificar los permisos de redistribución.
+Repositorio en preparación. El archivo base de la investigación contiene código de la aplicación, notebooks E12, E13, 16, 17 y 18 y resultados seleccionados. Los 17 enlaces directos a Kaggle están incorporados; queda pendiente la comprobación independiente de acceso y la transferencia de los archivos locales. El dataset completo, los pesos pesados y el manuscrito se mantendrán fuera de este repositorio. Los recursos visuales de terceros requieren verificar los permisos de redistribución.
