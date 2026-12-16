@@ -54,6 +54,25 @@ Fuente: evaluación final archivada de la investigación (1 952 imágenes). No c
 
 Mantener las particiones y semilla originales; recuperar los notebooks de análisis y entrenamiento E01–E11, ejecutar E12 y E13 y, finalmente, la evaluación 16 y Grad-CAM 17. No utilizar el conjunto de prueba para ajustar hiperparámetros ni umbrales. DefectVision requiere los pesos originales en formato `.keras` para nuevas inferencias.
 
+## DefectVision v1.1: recuperación de los modelos neuronales
+
+La aplicación se distribuye sin los pesos neuronales. La demostración consulta predicciones archivadas de 32 casos de la evaluación independiente; no realiza una nueva inferencia. Para analizar fotografías nuevas se necesitan TensorFlow y los pesos originales.
+
+| Perfil | Modelos requeridos | Tamaño aproximado sin comprimir |
+| --- | --- | ---: |
+| Light | E05, E06, E08, E11 | 307,75 MB |
+| Maximum | Los cuatro de Light más E03, E04, E07, E10 | 531,23 MB |
+
+**Recuperación sin reentrenamiento:**
+
+1. Abrir el [notebook 18 — Exportar modelos DefectVision](https://www.kaggle.com/code/pjgamer/18-exportar-modelos-defectvision).
+2. Si los ZIP ya están en Output, descargarlos. En caso contrario, ejecutar una copia con CPU, Internet Off y los outputs originales de E05, E06 y E08 como entradas. Añadir E11 si no se dispone de su archivo separado; para Maximum añadir E03, E04, E07 y E10.
+3. Descargar `DefectVision_Modelos_Light_restantes.zip` y `DefectVision_Modelo_E11.zip` (este último si se necesita y está disponible). Para Maximum, descargar adicionalmente `DefectVision_Modelos_Extension_Maximum.zip`.
+4. Extraer únicamente los archivos `.keras` en `DefectVision/models/` con sus nombres por experimento (por ejemplo, `E05.keras`).
+5. En Windows ejecutar `Instalar_Inferencia.bat` y utilizar el botón «Comprobar modelos» o reiniciar la aplicación.
+
+El notebook 18 busca los modelos por tamaño y SHA-256 exactos, y no genera los paquetes cuyos modelos requeridos falten. No necesita GPU, dataset ni reentrenamiento. No sustituir los pesos por checkpoints diferentes. La inferencia sobre fotografías nuevas aún requiere validación en el equipo de destino. Los archivos de salida de Kaggle no han sido comprobados directamente desde esta integración.
+
 ## Estado de publicación
 
 Repositorio en preparación. El archivo base de la investigación contiene código de la aplicación, notebooks E12, E13, 16, 17 y 18 y resultados seleccionados. Los 17 enlaces directos a Kaggle están incorporados; queda pendiente la comprobación independiente de acceso y la transferencia de los archivos locales. El dataset completo, los pesos pesados y el manuscrito se mantendrán fuera de este repositorio. Los recursos visuales de terceros requieren verificar los permisos de redistribución.
